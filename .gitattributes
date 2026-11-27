@@ -1,0 +1,11 @@
+# Normalize line endings: LF in the repo, so Windows and Linux CI agree.
+* text=auto eol=lf
+
+# Binary assets — never diff or convert.
+*.png binary
+*.jpg binary
+*.gif binary
+*.webp binary
+*.ttf binary
+*.otf binary
+*.aseprite binary
